@@ -1,6 +1,6 @@
 {
     "name": "@hug/ngx-date-picker",
-    "version": "22.0.1",
+    "version": "22.0.2",
     "description": "HUG Angular - date-picker component",
     "homepage": "https://github.com/dsi-hug/ngx-components",
     "license": "GPL-3.0-only",
@@ -40,8 +40,8 @@
     "peerDependencies": {
         "@angular/common": ">=22 <23",
         "@angular/core": ">=22 <23",
-        "@hug/ngx-core": "^22.0.0-alpha.7",
-        "@hug/ngx-time-picker": "^22.0.1",
+        "@hug/ngx-core": "^22.0.0-alpha.8",
+        "@hug/ngx-time-picker": "^22.0.2",
         "date-fns": "^2.30.0",
         "lodash-es": "^4.17.21",
         "rxjs": "^7.8.2"
