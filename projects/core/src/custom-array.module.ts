@@ -3,6 +3,11 @@ import { NgModule } from '@angular/core';
 declare global {
     interface Array<T> {
         // eslint-disable-next-line @typescript-eslint/method-signature-style
+        filter(
+            predicate: BooleanConstructor,
+            thisArg?: unknown,
+        ): Exclude<T, false | 0 | 0n | '' | null | undefined>[];
+        // eslint-disable-next-line @typescript-eslint/method-signature-style
         filterMap<U>(predicate: (value: T, index: number, array: T[]) => U | undefined, thisArg?: unknown): Exclude<U, undefined>[];
     }
 
