@@ -1,3 +1,7 @@
+## 22.0.0-alpha.7 (2026-12-11)
+
+This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
+
 ## 22.0.0-alpha.6 (2026-11-27)
 
 This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.

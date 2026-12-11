@@ -1,3 +1,24 @@
+## 22.0.1 (2026-12-11)
+
+### 🚀 Features
+
+- **actions-group, filters-group:** rename execute to click and add isApplyRequired #DESIGNSYS-114 ([#166](https://github.com/DSI-HUG/ngx-components/pull/166))
+- **filters:** add disabled state, integrate Matmenu, add withMainAction... ([#163](https://github.com/DSI-HUG/ngx-components/pull/163))
+
+### 🐛 Fixes
+
+- **filters-group:** update mat-chip-listbox to use activeVisibleFilters and improve selection handling (DESIGNSYS-114) ([5eeed964](https://github.com/DSI-HUG/ngx-components/commit/5eeed964))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v22.0.1`
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.7`
+
+### ❤️ Thank You
+
+- Eshtea @Eshtea
+- Esther Layat
+
 ## 22.0.1-alpha.3 (2026-11-27)
 
 ### 🐛 Fixes

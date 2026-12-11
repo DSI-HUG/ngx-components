@@ -1,3 +1,17 @@
+# 22.0.0 (2026-12-11)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f388467](https://github.com/DSI-HUG/ngx-components/commit/4f388467))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.7`
+
+### ❤️ Thank You
+
+- Esther Layat
+
 ## 22.0.0-alpha.5 (2026-11-27)
 
 ### 🌱 Dependencies

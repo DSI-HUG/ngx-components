@@ -1,3 +1,9 @@
+## 22.0.1 (2026-12-11)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.7`
+
 ## 22.0.1-alpha.1 (2026-11-27)
 
 ### 🌱 Dependencies
