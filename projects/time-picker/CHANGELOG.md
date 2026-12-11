@@ -1,3 +1,9 @@
+## 22.0.2 (2026-12-11)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-numeric-stepper**: upgraded to `v22.0.2`
+
 ## 22.0.1 (2026-12-11)
 
 ### 🌱 Dependencies

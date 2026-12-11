@@ -1,3 +1,10 @@
+## 22.0.2 (2026-12-11)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v22.0.2`
+- **@hug/ngx-tooltip**: upgraded to `v22.0.2`
+
 ## 22.0.1 (2026-12-11)
 
 ### 🌱 Dependencies
