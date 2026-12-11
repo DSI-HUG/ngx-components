@@ -48,7 +48,6 @@
         "rxjs": "^7.8.2"
     },
     "publishConfig": {
-        "access": "public",
-        "tag": "alpha"
+        "access": "public"
     }
 }

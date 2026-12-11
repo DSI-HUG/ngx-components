@@ -41,7 +41,6 @@
         "@angular/core": ">=22 <23"
     },
     "publishConfig": {
-        "access": "public",
-        "tag": "alpha"
+        "access": "public"
     }
 }

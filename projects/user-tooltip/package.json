@@ -41,7 +41,6 @@
         "@hug/ngx-user-card": "^22.0.1-alpha.1"
     },
     "publishConfig": {
-        "access": "public",
-        "tag": "alpha"
+        "access": "public"
     }
 }

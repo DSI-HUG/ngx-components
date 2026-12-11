@@ -5,6 +5,11 @@
             "dependsOn": [
                 "^build:ng"
             ]
+        },
+        "nx-release-publish": {
+            "options": {
+                "tag": "alpha"
+            }
         }
     },
     "release": {
