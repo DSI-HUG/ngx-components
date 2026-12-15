@@ -55,6 +55,20 @@ describe('NgxDateFormatProvider', () => {
 
     it('When monthYearOnly should build MatDateFormats correctly', () => {
         const factory = buildNgxMatDateFormatsFactory('monthYearOnly');
+        const formatExpected = (separator: string): MatDateFormats => {
+            const dateInput = `MM${separator}yyyy`;
+            return {
+                parse: {
+                    dateInput,
+                },
+                display: {
+                    dateInput,
+                    monthYearLabel: standardMonthYearLabel,
+                    dateA11yLabel: standardDateA11yLabel,
+                    monthYearA11yLabel: standardMonthYearA11yLabel,
+                },
+            };
+        };
 
         const standardExpected: MatDateFormats = {
             parse: {
@@ -95,7 +109,7 @@ describe('NgxDateFormatProvider', () => {
                 monthYearA11yLabel: 'MMMM de yyyy',
             },
         });
-        isEqualsTo(factory, localePl, standardExpected);
+        isEqualsTo(factory, localePl, formatExpected('.'));
         isEqualsTo(factory, localeSv, {
             parse: {
                 dateInput: 'yyyy-MM',

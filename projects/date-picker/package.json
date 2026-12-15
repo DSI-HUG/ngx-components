@@ -43,7 +43,7 @@
         "@hug/ngx-core": "^22.0.0-alpha.6",
         "@hug/ngx-time-picker": "^22.0.1-alpha.1",
         "date-fns": "^2.30.0",
-        "lodash-es": "^4.17.21",
+        "lodash-es": "^4.18.1",
         "rxjs": "^7.8.2"
     },
     "publishConfig": {

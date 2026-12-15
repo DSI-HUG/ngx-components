@@ -125,8 +125,6 @@ export class NgxSnackbarComponent implements OnInit, AfterViewInit, OnDestroy {
 
     /**
      * Creates an instance of SnackbarComponent.
-     * @param elementRef
-     * @param renderer
      */
     public constructor() {
         this.host = this.elementRef.nativeElement;
@@ -165,7 +163,6 @@ export class NgxSnackbarComponent implements OnInit, AfterViewInit, OnDestroy {
 
     /**
      * used to recalculate the position of the snackbar on the X axis when resizing / changing from landscape to portrait and vice versa
-     * @param event
      */
     @HostListener('window:resize', [])
     public onResize(): void {
@@ -250,7 +247,7 @@ export class NgxSnackbarComponent implements OnInit, AfterViewInit, OnDestroy {
 
     /**
      * emit animation done
-     * @param event
+     * @param event The animation event.
      */
     protected animationDone(event: Event): void {
         this.onAnimationDone.emit(event);
@@ -354,7 +351,7 @@ export class NgxSnackbarComponent implements OnInit, AfterViewInit, OnDestroy {
     }
 
     /**
-     * recalculate X position for the snackbar (see @HostListener)
+     * recalculate X position for the snackbar (see `@HostListener`)
      */
     private setNewWidth(): void {
         const { innerContainerWidth } = this.computePosition();
@@ -371,7 +368,7 @@ export class NgxSnackbarComponent implements OnInit, AfterViewInit, OnDestroy {
      * to cause unexpected behavior (understand bug)
      * there is also a known bug, if you close a snackbar which share anchor and container with an other one created at the same moment
      * adaptation of the position will not be performed correctly, see demo for more information about how to avoid this behavior
-     * @param height
+     * @param height The height of the disposed snackbar.
      */
     private launchAdaptAnimation(height: number): void {
         let direction = 1;

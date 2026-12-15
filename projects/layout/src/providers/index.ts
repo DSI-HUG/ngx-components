@@ -10,6 +10,7 @@ export * from './ngx-layout-intl';
  * @param options - The component's providing options.
  * @param options.translationsPath - The path to the translations files (default: `translations/ngx-layout`).
  * @param options.customIntl - A custom internationalization class to inject.
+ * @returns The environment providers to register at the application level.
  */
 export const provideNgxLayout = (
     options?: NgxOptionsIntl<NgxLayoutIntl>,

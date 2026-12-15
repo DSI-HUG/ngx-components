@@ -71,7 +71,10 @@ export class NgxTimePickerComponent implements ControlValueAccessor {
         this.changeDetectorRef.markForCheck();
     }
 
-    /** To get the step of the minutes arrows */
+    /**
+     * To get the step of the minutes arrows
+     * @returns The step of the minutes arrows.
+     */
     public get step(): NumberInput {
         return this._step;
     }
@@ -83,7 +86,10 @@ export class NgxTimePickerComponent implements ControlValueAccessor {
         this.changeDetectorRef.markForCheck();
     }
 
-    /** To get disabled attribute. */
+    /**
+     * To get disabled attribute.
+     * @returns The disabled state.
+     */
     public get disabled(): BooleanInput {
         return this._disabled;
     }
@@ -202,14 +208,17 @@ export class NgxTimePickerComponent implements ControlValueAccessor {
         }
     }
 
-    /** get accessor */
+    /**
+     * get accessor
+     * @returns The current value.
+     */
     public get value(): Date | undefined {
         return this._value;
     }
 
     /**
      * From ControlValueAccessor interface
-     * @param value
+     * @param value The value to write.
      */
     public writeValue(value: Date | undefined): void {
         if ((value ?? null) !== (this._value ?? null)) {
@@ -225,7 +234,7 @@ export class NgxTimePickerComponent implements ControlValueAccessor {
 
     /**
      * From ControlValueAccessor interface
-     * @param fn
+     * @param fn The callback to call when the value changes.
      */
     public registerOnChange(fn: (_a: unknown) => void): void {
         this.onChangeCallback = fn;
@@ -233,7 +242,7 @@ export class NgxTimePickerComponent implements ControlValueAccessor {
 
     /**
      * From ControlValueAccessor interface
-     * @param fn
+     * @param fn The callback to call when the control is touched.
      */
     public registerOnTouched(fn: () => void): void {
         this.onTouchedCallback = fn;

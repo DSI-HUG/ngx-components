@@ -4,6 +4,7 @@ import type { MatDateFormats } from '@angular/material/core';
  * Build a mask for given locale + date format options.
  * @param localeId the locale.
  * @param options the date format options.
+ * @returns the date mask.
  */
 const buildMaskFromParts = (localeId: string, options: Intl.DateTimeFormatOptions): string => {
     const formatter = new Intl.DateTimeFormat(localeId, options);
@@ -68,6 +69,7 @@ export type NgxDateFormat = 'full' | 'long' | 'short' | 'monthYearOnly' | 'yearO
  * Build a factory for MAT_DATE_FORMATS like `yyyy.MM.dd HH:mm:ss`.
  * <br>Only works with <b>Latin alphabet</b>.
  * @param dateFormat the date format to use.
+ * @returns a factory building the MatDateFormats for a given locale.
  */
 export const buildNgxMatDateFormatsFactory = (dateFormat: NgxDateFormat) => (localeId: string): MatDateFormats => {
     const options: Intl.DateTimeFormatOptions = {

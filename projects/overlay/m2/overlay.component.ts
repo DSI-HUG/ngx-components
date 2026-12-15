@@ -66,14 +66,14 @@ export class NgxOverlayComponent implements OnChanges {
     protected overlayContainer = inject(OverlayContainer);
     protected mediaService = inject(NgxMediaService);
 
-    private show$ = new ReplaySubject<ShowParams>(1);
-    private hide$ = new Subject<void>();
+    private readonly show$ = new ReplaySubject<ShowParams>(1);
+    private readonly hide$ = new Subject<void>();
 
     /** Renvoie une valeur qui indique si le dialog est affiché. */
-    private isMobileExt$ = new BehaviorSubject<boolean | undefined>(undefined);
+    private readonly isMobileExt$ = new BehaviorSubject<boolean | undefined>(undefined);
 
     private _hasBackdrop = true;
-    private ownerElement$ = new BehaviorSubject<HTMLElement | undefined>(undefined);
+    private readonly ownerElement$ = new BehaviorSubject<HTMLElement | undefined>(undefined);
 
     @Input() public set hasBackdrop(value: BooleanInput) {
         this._hasBackdrop = coerceBooleanProperty(value);
@@ -202,9 +202,9 @@ export class NgxOverlayComponent implements OnChanges {
 
     /**
      * Affiche le dialog.
-     * @param eventOrOffsetX
-     * @param offsetY
-     * @param context
+     * @param eventOrOffsetX The mouse event used as origin, or the horizontal offset.
+     * @param offsetY The vertical offset.
+     * @param context The context passed to the overlay content.
      */
     public show(eventOrOffsetX?: MouseEvent | number, offsetY?: number, context?: unknown): void {
         if (typeof eventOrOffsetX === 'number') {
