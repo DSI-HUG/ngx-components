@@ -1,20 +1,35 @@
-## 22.0.1-alpha.1 (2026-11-27)
+## 22.0.0-alpha.6 (2026-11-27)
 
 ### 🌱 Dependencies
 
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.6`
 
-## 22.0.1-alpha.0 (2026-11-18)
+## 21.3.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v21.5.0`
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
+## 22.0.0-alpha.5 (2026-11-18)
 
 ### 🌱 Dependencies
 
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.5`
 
-# 22.0.0 (2026-11-18)
+## 22.0.0-alpha.4 (2026-11-18)
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.4 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 
 ### 🌱 Dependencies
 
@@ -24,31 +39,28 @@
 
 - Esther Layat
 
-## 22.0.0-alpha.3 (2026-04-02)
-
-### 🐛 Fixes
-
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+## 21.2.1 (2026-11-11)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.3`
+- **@hug/ngx-core**: upgraded to `v21.4.0`
+
+## 21.2.0 (2026-08-03)
+
+### 🚀 Features
+
+- **i18n:** use shortTitle to chose service to use + clean (#NGXCPTS-56) ([f5cf892](https://github.com/DSI-HUG/ngx-components/commit/f5cf892))
+- **i18n:** adding adapter to use old and new data for usercard display and intl (#NGXCPTS-56) ([e7b74c8](https://github.com/DSI-HUG/ngx-components/commit/e7b74c8))
 
 ### ❤️ Thank You
 
-- Esther Layat
+- Mathieu VALENTIN
 
-## 22.0.0-alpha.2 (2026-04-01)
-
-### 🌱 Dependencies
-
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.2`
-
-## 22.0.0-alpha.1 (2026-03-13)
+## 21.1.2 (2026-07-17)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.1`
+- **@hug/ngx-core**: upgraded to `v21.3.2`
 
 ## 21.1.1 (2026-07-15)
 
@@ -70,7 +82,33 @@
 
 - Mathieu VALENTIN
 
-# 21.0.0 (2026-01-07)
+## 22.0.0-alpha.3 (2026-04-02)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.3`
+
+### ❤️ Thank You
+
+- Esther Layat
+
+## 22.0.0-alpha.2 (2026-04-01)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.2`
+
+## 22.0.0-alpha.1 (2026-03-13)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.1`
+
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -86,7 +124,7 @@
 - damien-guillermet @damien-guillermet
 - Guillaume Marcel
 
-# 4.0.0 (2025-11-06)
+## 4.0.0 (2025-11-06)
 
 ### 🚀 Features
 
@@ -102,7 +140,7 @@
 
 This was a version bump only for @hug/ngx-user-card to align it with other projects, there were no code changes.
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -112,7 +150,7 @@ This was a version bump only for @hug/ngx-user-card to align it with other proje
 
 - damien-guillermet @damien-guillermet
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

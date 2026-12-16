@@ -2,6 +2,17 @@
 
 This was a version bump only for @hug/ngx-snackbar to align it with other projects, there were no code changes.
 
+## 21.1.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
 ## 22.0.0-alpha.4 (2026-11-18)
 
 This was a version bump only for @hug/ngx-snackbar to align it with other projects, there were no code changes.
@@ -10,7 +21,7 @@ This was a version bump only for @hug/ngx-snackbar to align it with other projec
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 
 ### ❤️ Thank You
 
@@ -24,7 +35,7 @@ This was a version bump only for @hug/ngx-snackbar to align it with other projec
 
 This was a version bump only for @hug/ngx-snackbar to align it with other projects, there were no code changes.
 
-# 21.0.0 (2026-01-07)
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -42,7 +53,7 @@ This was a version bump only for @hug/ngx-snackbar to align it with other projec
 
 This was a version bump only for @hug/ngx-snackbar to align it with other projects, there were no code changes.
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -57,7 +68,7 @@ This was a version bump only for @hug/ngx-snackbar to align it with other projec
 - Badisi @Badisi
 - damien-guillermet @damien-guillermet
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

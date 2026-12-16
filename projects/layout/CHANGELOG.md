@@ -1,4 +1,4 @@
-## 22.0.1-alpha.3 (2026-11-27)
+## 22.0.0-alpha.22 (2026-11-27)
 
 ### 🐛 Fixes
 
@@ -6,14 +6,14 @@
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-sidenav**: upgraded to `v22.0.1-alpha.1`
+- **@hug/ngx-sidenav**: upgraded to `v22.0.0-alpha.6`
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.6`
 
 ### ❤️ Thank You
 
 - Esther Layat
 
-## 22.0.1-alpha.2 (2026-11-25)
+## 22.0.0-alpha.21 (2026-11-25)
 
 ### 🚀 Features
 
@@ -23,7 +23,7 @@
 
 - Eshtea @Eshtea
 
-## 22.0.1-alpha.1 (2026-11-20)
+## 22.0.0-alpha.20 (2026-11-20)
 
 ### 🚀 Features
 
@@ -33,14 +33,30 @@
 
 - Eshtea @Eshtea
 
-## 22.0.1-alpha.0 (2026-11-18)
+## 21.2.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-sidenav**: upgraded to `v22.0.1-alpha.0`
+- **@hug/ngx-sidenav**: upgraded to `v21.1.0`
+- **@hug/ngx-core**: upgraded to `v21.5.0`
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
+## 22.0.0-alpha.19 (2026-11-18)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v22.0.0-alpha.5`
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.5`
 
-# 22.0.0 (2026-11-18)
+## 22.0.0-alpha.18 (2026-11-18)
 
 ### 🚀 Features
 
@@ -84,7 +100,7 @@
 - **actions-group:** add missing export for action.directive #DESIGNSYS-213 ([0aaf713](https://github.com/DSI-HUG/ngx-components/commit/0aaf713))
 - **actions-group:** add NgxActionDirective and update content projection #DESIGNSYS-213 ([b137908](https://github.com/DSI-HUG/ngx-components/commit/b137908))
 - **search-bar-container:** remove focus from the input at startup #DESIGNSYS-115 ([8be134b](https://github.com/DSI-HUG/ngx-components/commit/8be134b))
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.4 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 - **search-bar:** correct the variable names #DESIGNSYS-103 ([14d7e32](https://github.com/DSI-HUG/ngx-components/commit/14d7e32))
 - **filters-group:** correct the variable names #DESIGNSYS-177 ([322270a](https://github.com/DSI-HUG/ngx-components/commit/322270a))
 - **layout:** adjust the padding #DESIGNSYS-178 ([eaf75f6](https://github.com/DSI-HUG/ngx-components/commit/eaf75f6))
@@ -103,7 +119,7 @@
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-sidenav**: upgraded to `v22.0.0`
+- **@hug/ngx-sidenav**: upgraded to `v22.0.0-alpha.4`
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.4`
 
 ### ❤️ Thank You
@@ -122,6 +138,13 @@
 
 - Esther Layat
 
+## 21.1.3 (2026-11-11)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v21.0.6`
+- **@hug/ngx-core**: upgraded to `v21.4.0`
+
 ## 22.0.0-alpha.16 (2026-11-06)
 
 ### 🚀 Features
@@ -136,6 +159,35 @@
 ### ❤️ Thank You
 
 - Faraone Damien
+- Mathieu VALENTIN
+
+## 21.1.2 (2026-07-17)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v21.0.5`
+- **@hug/ngx-core**: upgraded to `v21.3.2`
+
+## 21.1.1 (2026-07-15)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v21.0.4`
+- **@hug/ngx-core**: upgraded to `v21.3.1`
+
+## 21.1.0 (2026-07-14)
+
+### 🚀 Features
+
+- **i18n:** remove country from translations filenames and invert intl fetch logic #NGXCPTS-54 ([d92afc9](https://github.com/DSI-HUG/ngx-components/commit/d92afc9))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-sidenav**: upgraded to `v21.0.3`
+- **@hug/ngx-core**: upgraded to `v21.3.0`
+
+### ❤️ Thank You
+
 - Mathieu VALENTIN
 
 ## 22.0.0-alpha.15 (2026-06-03)
@@ -215,7 +267,7 @@ This was a version bump only for @hug/ngx-layout to align it with other projects
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 
 ### 🌱 Dependencies
 
@@ -327,28 +379,6 @@ This was a version bump only for @hug/ngx-layout to align it with other projects
 
 - Esther Layat
 
-## 21.1.1 (2026-07-15)
-
-### 🌱 Dependencies
-
-- **@hug/ngx-sidenav**: upgraded to `v21.0.4`
-- **@hug/ngx-core**: upgraded to `v21.3.1`
-
-## 21.1.0 (2026-07-14)
-
-### 🚀 Features
-
-- **i18n:** remove country from translations filenames and invert intl fetch logic #NGXCPTS-54 ([d92afc9](https://github.com/DSI-HUG/ngx-components/commit/d92afc9))
-
-### 🌱 Dependencies
-
-- **@hug/ngx-sidenav**: upgraded to `v21.0.3`
-- **@hug/ngx-core**: upgraded to `v21.3.0`
-
-### ❤️ Thank You
-
-- Mathieu VALENTIN
-
 ## 21.0.2 (2026-02-13)
 
 ### 🌱 Dependencies
@@ -363,7 +393,7 @@ This was a version bump only for @hug/ngx-layout to align it with other projects
 - **@hug/ngx-sidenav**: upgraded to `v21.0.1`
 - **@hug/ngx-core**: upgraded to `v21.1.0`
 
-# 21.0.0 (2026-01-07)
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -430,7 +460,7 @@ This was a version bump only for @hug/ngx-layout to align it with other projects
 - damien-guillermet @damien-guillermet
 - dsi-hug-bot @dsi-hug-bot
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -460,7 +490,7 @@ This was a version bump only for @hug/ngx-layout to align it with other projects
 
 - Serge
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

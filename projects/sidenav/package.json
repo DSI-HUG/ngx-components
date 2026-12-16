@@ -1,6 +1,6 @@
 {
     "name": "@hug/ngx-sidenav",
-    "version": "22.0.1-alpha.1",
+    "version": "22.0.0-alpha.6",
     "description": "HUG Angular - sidenav component",
     "homepage": "https://github.com/dsi-hug/ngx-components",
     "license": "GPL-3.0-only",

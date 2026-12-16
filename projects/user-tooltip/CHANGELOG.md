@@ -1,37 +1,87 @@
-## 22.0.1-alpha.1 (2026-11-27)
+## 22.0.0-alpha.6 (2026-11-27)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-user-card**: upgraded to `v22.0.1-alpha.1`
-- **@hug/ngx-tooltip**: upgraded to `v22.0.1-alpha.1`
+- **@hug/ngx-user-card**: upgraded to `v22.0.0-alpha.6`
+- **@hug/ngx-tooltip**: upgraded to `v22.0.0-alpha.6`
 
-## 22.0.1-alpha.0 (2026-11-18)
+## 21.1.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-user-card**: upgraded to `v22.0.1-alpha.0`
-- **@hug/ngx-tooltip**: upgraded to `v22.0.1-alpha.0`
+- **@hug/ngx-user-card**: upgraded to `v21.3.0`
+- **@hug/ngx-tooltip**: upgraded to `v21.1.0`
 
-# 22.0.0 (2026-11-18)
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
+## 22.0.0-alpha.5 (2026-11-18)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v22.0.0-alpha.5`
+- **@hug/ngx-tooltip**: upgraded to `v22.0.0-alpha.5`
+
+## 22.0.0-alpha.4 (2026-11-18)
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.4 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-user-card**: upgraded to `v22.0.0`
-- **@hug/ngx-tooltip**: upgraded to `v22.0.0`
+- **@hug/ngx-user-card**: upgraded to `v22.0.0-alpha.4`
+- **@hug/ngx-tooltip**: upgraded to `v22.0.0-alpha.4`
 
 ### ❤️ Thank You
 
 - Esther Layat
 
+## 21.0.7 (2026-11-11)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v21.2.1`
+- **@hug/ngx-tooltip**: upgraded to `v21.0.6`
+
+## 21.0.6 (2026-08-03)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v21.2.0`
+
+## 21.0.5 (2026-07-17)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v21.1.2`
+- **@hug/ngx-tooltip**: upgraded to `v21.0.5`
+
+## 21.0.4 (2026-07-15)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v21.1.1`
+- **@hug/ngx-tooltip**: upgraded to `v21.0.4`
+
+## 21.0.3 (2026-07-14)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-user-card**: upgraded to `v21.1.0`
+- **@hug/ngx-tooltip**: upgraded to `v21.0.3`
+
 ## 22.0.0-alpha.3 (2026-04-02)
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
 
 ### 🌱 Dependencies
 
@@ -56,20 +106,6 @@
 - **@hug/ngx-user-card**: upgraded to `v22.0.0-alpha.1`
 - **@hug/ngx-tooltip**: upgraded to `v22.0.0-alpha.1`
 
-## 21.0.4 (2026-07-15)
-
-### 🌱 Dependencies
-
-- **@hug/ngx-user-card**: upgraded to `v21.1.1`
-- **@hug/ngx-tooltip**: upgraded to `v21.0.4`
-
-## 21.0.3 (2026-07-14)
-
-### 🌱 Dependencies
-
-- **@hug/ngx-user-card**: upgraded to `v21.1.0`
-- **@hug/ngx-tooltip**: upgraded to `v21.0.3`
-
 ## 21.0.2 (2026-02-13)
 
 ### 🌱 Dependencies
@@ -82,7 +118,7 @@
 
 - **@hug/ngx-tooltip**: upgraded to `v21.0.1`
 
-# 21.0.0 (2026-01-07)
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -112,7 +148,7 @@
 
 - dsi-hug-bot @dsi-hug-bot
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -135,7 +171,7 @@
 - dsi-hug-bot @dsi-hug-bot
 - Serge @serge
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

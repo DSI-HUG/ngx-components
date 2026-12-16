@@ -2,6 +2,17 @@
 
 This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
 
+## 21.5.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
 ## 22.0.0-alpha.5 (2026-11-18)
 
 This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
@@ -24,30 +35,31 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 - Mathieu VALENTIN
 - pdth @pdth
 
-## 22.0.0-alpha.3 (2026-04-02)
-
-### 🐛 Fixes
-
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
-
-### ❤️ Thank You
-
-- Esther Layat
-
-## 22.0.0-alpha.2 (2026-04-01)
-
-This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
-
-## 22.0.0-alpha.1 (2026-03-13)
+## 21.4.0 (2026-11-11)
 
 ### 🚀 Features
 
-- **layout:** add NgxActionsGroupComponent #DESIGNSYS-180 ([7dc1e4e](https://github.com/DSI-HUG/ngx-components/commit/7dc1e4e))
-- **app-bar:** added the ngx-app-bar component #DESIGNSYS-101 ([0cc08f3](https://github.com/DSI-HUG/ngx-components/commit/0cc08f3))
+- **NGXCPTS-49:** pr review optimization ([ff73d68](https://github.com/DSI-HUG/ngx-components/commit/ff73d68))
+- **NGXCPTS-60:** new date format standard for de-CH ([87aaee0](https://github.com/DSI-HUG/ngx-components/commit/87aaee0))
+
+### 🐛 Fixes
+
+- **FC-145:** partial date test fix ([d2d3a63](https://github.com/DSI-HUG/ngx-components/commit/d2d3a63))
 
 ### ❤️ Thank You
 
-- Esther Layat
+- Guillaume Marcel
+- Nathanael Martin @nathanaelmartin
+
+## 21.3.2 (2026-07-17)
+
+### 🐛 Fixes
+
+- **g11n:** rethrow properly failing catch #DMDPAT-635 ([24ff4b0](https://github.com/DSI-HUG/ngx-components/commit/24ff4b0))
+
+### ❤️ Thank You
+
+- Mathieu VALENTIN
 
 ## 21.3.1 (2026-07-15)
 
@@ -71,6 +83,31 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 
 - Mathieu VALENTIN
 - pdth @pdth
+
+## 22.0.0-alpha.3 (2026-04-02)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+
+### ❤️ Thank You
+
+- Esther Layat
+
+## 22.0.0-alpha.2 (2026-04-01)
+
+This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
+
+## 22.0.0-alpha.1 (2026-03-13)
+
+### 🚀 Features
+
+- **layout:** add NgxActionsGroupComponent #DESIGNSYS-180 ([7dc1e4e](https://github.com/DSI-HUG/ngx-components/commit/7dc1e4e))
+- **app-bar:** added the ngx-app-bar component #DESIGNSYS-101 ([0cc08f3](https://github.com/DSI-HUG/ngx-components/commit/0cc08f3))
+
+### ❤️ Thank You
+
+- Esther Layat
 
 ## 21.2.0 (2026-02-13)
 
@@ -113,7 +150,7 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 - damien-guillermet @damien-guillermet
 - Nathanael Martin @nathanaelmartin
 
-# 21.0.0 (2026-01-07)
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -129,7 +166,7 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 - damien-guillermet @damien-guillermet
 - Guillaume Marcel
 
-# 4.0.0 (2025-11-06)
+## 4.0.0 (2025-11-06)
 
 ### 🚀 Features
 
@@ -176,7 +213,7 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 
 This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -188,7 +225,7 @@ This was a version bump only for @hug/ngx-core to align it with other projects, 
 - damien-guillermet @damien-guillermet
 - Serge @serge
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

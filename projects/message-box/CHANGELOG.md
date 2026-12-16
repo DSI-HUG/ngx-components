@@ -2,6 +2,17 @@
 
 This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
 
+## 21.2.0 (2026-11-20)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
 ## 22.0.0-alpha.4 (2026-11-18)
 
 ### 🚀 Features
@@ -11,24 +22,6 @@ This was a version bump only for @hug/ngx-message-box to align it with other pro
 ### ❤️ Thank You
 
 - Nathanael Martin @nathanaelmartin
-
-## 22.0.0-alpha.3 (2026-04-02)
-
-### 🐛 Fixes
-
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
-
-### ❤️ Thank You
-
-- Esther Layat
-
-## 22.0.0-alpha.2 (2026-04-01)
-
-This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
-
-## 22.0.0-alpha.1 (2026-03-13)
-
-This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
 
 ## 21.1.0 (2026-04-23)
 
@@ -41,6 +34,20 @@ This was a version bump only for @hug/ngx-message-box to align it with other pro
 
 - Nathanael Martin @nathanaelmartin
 
+## 22.0.0-alpha.3 (2026-04-02)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+
+### ❤️ Thank You
+
+- Esther Layat
+
+## 22.0.0-alpha.2 (2026-04-01)
+
+This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
+
 ## 21.0.1 (2026-03-27)
 
 ### 🐛 Fixes
@@ -51,7 +58,11 @@ This was a version bump only for @hug/ngx-message-box to align it with other pro
 
 - Damien Guillermet @damien-guillermet
 
-# 21.0.0 (2026-01-07)
+## 22.0.0-alpha.1 (2026-03-13)
+
+This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
+
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -65,15 +76,11 @@ This was a version bump only for @hug/ngx-message-box to align it with other pro
 
 - Guillaume Marcel
 
-## 3.0.2 (2025-05-12)
-
-This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
-
 ## 3.0.1 (2025-03-13)
 
 This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -85,7 +92,7 @@ This was a version bump only for @hug/ngx-message-box to align it with other pro
 - damien-guillermet @damien-guillermet
 - Serge @serge
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features

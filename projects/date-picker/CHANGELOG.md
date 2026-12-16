@@ -1,60 +1,66 @@
-## 22.0.1-alpha.1 (2026-11-27)
+## 22.0.0-alpha.6 (2026-11-27)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-time-picker**: upgraded to `v22.0.1-alpha.1`
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.6`
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.6`
 
-## 22.0.1-alpha.0 (2026-11-18)
+## 21.3.0 (2026-11-20)
 
-### 🌱 Dependencies
+### 🚀 Features
 
-- **@hug/ngx-time-picker**: upgraded to `v22.0.1-alpha.0`
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.5`
-
-# 22.0.0 (2026-11-18)
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f611379](https://github.com/DSI-HUG/ngx-components/commit/f611379))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e))
 
 ### 🐛 Fixes
 
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+- **NgxDatepickerMaskDirective:** emit dateChange for a complete date or on blur (#NGXCPTS-47) ([07e65cc](https://github.com/DSI-HUG/ngx-components/commit/07e65cc))
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-time-picker**: upgraded to `v22.0.0`
+- **@hug/ngx-time-picker**: upgraded to `v21.3.0`
+- **@hug/ngx-core**: upgraded to `v21.5.0`
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+- keaa @KEAA
+
+## 22.0.0-alpha.5 (2026-11-18)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.5`
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.5`
+
+## 22.0.0-alpha.4 (2026-11-18)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.4 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.4`
 - **@hug/ngx-core**: upgraded to `v22.0.0-alpha.4`
 
 ### ❤️ Thank You
 
 - Esther Layat
 
-## 22.0.0-alpha.3 (2026-04-02)
-
-### 🐛 Fixes
-
-- **package:** update versions to 22.0.0-alpha.2 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+## 21.2.3 (2026-11-11)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.3`
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.3`
+- **@hug/ngx-time-picker**: upgraded to `v21.2.4`
+- **@hug/ngx-core**: upgraded to `v21.4.0`
 
-### ❤️ Thank You
-
-- Esther Layat
-
-## 22.0.0-alpha.2 (2026-04-01)
+## 21.2.2 (2026-07-17)
 
 ### 🌱 Dependencies
 
-- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.2`
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.2`
-
-## 22.0.0-alpha.1 (2026-03-13)
-
-### 🌱 Dependencies
-
-- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.1`
-- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.1`
+- **@hug/ngx-time-picker**: upgraded to `v21.2.3`
+- **@hug/ngx-core**: upgraded to `v21.3.2`
 
 ## 21.2.1 (2026-07-15)
 
@@ -86,11 +92,40 @@
 - Nathanael Martin @nathanaelmartin
 - spln @spln
 
+## 22.0.0-alpha.3 (2026-04-02)
+
+### 🐛 Fixes
+
+- **package:** update versions to 22.0.0-alpha.3 for multiple components ([4f38846](https://github.com/DSI-HUG/ngx-components/commit/4f38846))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.3`
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.3`
+
+### ❤️ Thank You
+
+- Esther Layat
+
+## 22.0.0-alpha.2 (2026-04-01)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.2`
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.2`
+
 ## 21.1.3 (2026-03-27)
 
 ### 🌱 Dependencies
 
 - **@hug/ngx-time-picker**: upgraded to `v21.2.0`
+
+## 22.0.0-alpha.1 (2026-03-13)
+
+### 🌱 Dependencies
+
+- **@hug/ngx-time-picker**: upgraded to `v22.0.0-alpha.1`
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.1`
 
 ## 21.1.2 (2026-03-10)
 
@@ -133,7 +168,7 @@
 - Aniata Lehartel
 - damien-guillermet @damien-guillermet
 
-# 21.0.0 (2026-01-07)
+## 21.0.0 (2026-01-07)
 
 ### ⚠️  Breaking Changes
 
@@ -163,7 +198,7 @@
 
 - dsi-hug-bot @dsi-hug-bot
 
-# 3.0.0 (2025-02-06)
+## 3.0.0 (2025-02-06)
 
 ### 🚀 Features
 
@@ -197,7 +232,7 @@
 
 - Maxime F.
 
-# 2.0.0 (2024-09-11)
+## 2.0.0 (2024-09-11)
 
 
 ### 🚀 Features
