@@ -13,7 +13,7 @@ import { MatProgressSpinner } from '@angular/material/progress-spinner';
 import { MatSlideToggle } from '@angular/material/slide-toggle';
 import { MatTooltip } from '@angular/material/tooltip';
 
-import { resizeSignal } from '../common/resize-signal';
+import { resizeSignal } from '@hug/ngx-core';
 import { NgxLayoutIntl } from '../providers';
 import { NgxExpandedDirective } from './expanded-filter.directive';
 import { FILTER_TOKEN, type NgxComplexFilter, type NgxToggleFilter } from './filter-chip.model';

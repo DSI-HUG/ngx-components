@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { timer } from 'rxjs';
 
-import { resizeSignal } from '../../common/resize-signal';
+import { resizeSignal } from '@hug/ngx-core';
 import type { Snackbar } from '../snackbar.service';
 
 @Component({

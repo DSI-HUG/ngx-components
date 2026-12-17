@@ -7,4 +7,5 @@ export * from './guards';
 export * from './key-codes';
 export * from './pipes';
 export * from './providers';
+export * from './resize-signal';
 export * from './services/media.service';

@@ -1,1 +1,3 @@
-export const m3 = 'M3';
+export * from './snackbar-container.component';
+export * from './snackbar.service';
+

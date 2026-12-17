@@ -34,8 +34,10 @@
         "release:dry-run": "npm run release -- --dry-run"
     },
     "peerDependencies": {
+        "@angular/material": ">=22 <23",
         "@angular/common": ">=22 <23",
         "@angular/core": ">=22 <23",
+        "@hug/ngx-core": ">=22 <23",
         "rxjs": "^7.8.2"
     },
     "publishConfig": {

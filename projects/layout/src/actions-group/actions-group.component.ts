@@ -4,7 +4,7 @@ import { MatIcon } from '@angular/material/icon';
 import { MatMenu, MatMenuItem, MatMenuTrigger } from '@angular/material/menu';
 import { MatTooltip } from '@angular/material/tooltip';
 
-import { resizeSignal } from '../common/resize-signal';
+import { resizeSignal } from '@hug/ngx-core';
 import { NgxLayoutIntl } from '../providers';
 import { NgxActionDirective } from './action.directive';
 

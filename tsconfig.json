@@ -46,6 +46,12 @@
             "@hug/ngx-snackbar/m2": [
                 "./projects/snackbar/m2"
             ],
+            "@hug/ngx-snackbar/*": [
+                "./projects/snackbar/src/*"
+            ],
+            "@hug/ngx-snackbar": [
+                "./projects/snackbar/src"
+            ],
             "@hug/ngx-splitter/m2": [
                 "./projects/splitter/m2"
             ],

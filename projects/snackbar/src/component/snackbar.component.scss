@@ -56,22 +56,29 @@
 
         @include mat.icon-button-overrides(
             (
-                icon-size: 1rem,
-                touch-target-size: 1.5rem,
-                state-layer-size: 1.5rem,
-                container-shape: 0.5rem
+                icon-size: 1.5rem,
+                touch-target-size: 2rem,
+                state-layer-size: 2rem
             )
         );
 
         mat-icon {
-            font-size: 1rem;
-            height: 1rem;
-            width: 1rem;
+            font-size: 1.25rem;
+            height: 1.25rem;
+            width: 1.25rem;
         }
 
+        @include mat.button-density(-1);
         @include mat.button-overrides(
             (
-                text-label-text-color: var(--action-color)
+                filled-horizontal-padding: var(--hy-spacing-medium-small),
+                outlined-horizontal-padding: var(--hy-spacing-medium-small),
+                tonal-horizontal-padding: var(--hy-spacing-medium-small),
+                text-horizontal-padding: var(--hy-spacing-medium-small),
+                text-with-icon-horizontal-padding: var(--hy-spacing-medium-small),
+                text-label-text-color: var(--action-color),
+                text-state-layer-color: var(--action-color),
+                text-ripple-color: color-mix(in srgb, var(--action-color) 10%, transparent)
             )
         );
 

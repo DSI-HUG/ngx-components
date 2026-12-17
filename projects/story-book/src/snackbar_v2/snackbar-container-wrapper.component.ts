@@ -1,8 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 
-import { ErrorSnackbar, InfoSnackbar, SnackbarAction, SnackbarService, type SnackbarSeverity, SuccessSnackbar, WarnSnackbar } from '../../../layout/src/snackbar/snackbar.service';
-import { NgxSnackbarContainerComponent } from '../../../layout/src/snackbar/snackbar-container.component';
+import { ErrorSnackbar, InfoSnackbar, NgxSnackbarContainerComponent, SnackbarAction, SnackbarService, type SnackbarSeverity, SuccessSnackbar, WarnSnackbar } from '@hug/ngx-snackbar';
 
 @Component({
     selector: 'storybook-snackbar-container-wrapper',

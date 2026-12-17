@@ -1,6 +1,6 @@
 import { type Meta, moduleMetadata, type StoryObj } from '@storybook/angular';
 
-import { NgxSnackbarContainerComponent } from '../../../layout/src/snackbar/snackbar-container.component';
+import { NgxSnackbarContainerComponent } from '@hug/ngx-snackbar';
 import { StorybookSnackbarContainerWrapperComponent } from './snackbar-container-wrapper.component';
 
 const meta: Meta<NgxSnackbarContainerComponent> = {
