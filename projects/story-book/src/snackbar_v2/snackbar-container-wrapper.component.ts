@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 
-import { ErrorSnackbar, InfoSnackbar, NgxSnackbarContainerComponent, SnackbarAction, SnackbarService, type SnackbarSeverity, SuccessSnackbar, WarnSnackbar } from '@hug/ngx-snackbar';
+import { NgxErrorSnackbar, NgxInfoSnackbar, NgxSnackbarAction, NgxSnackbarContainerComponent, NgxSuccessSnackbar, NgxWarnSnackbar, SnackbarService, type SnackbarSeverity } from '@hug/ngx-snackbar';
 
 @Component({
     selector: 'storybook-snackbar-container-wrapper',
@@ -22,10 +22,10 @@ export class StorybookSnackbarContainerWrapperComponent {
     protected addSnackbar(severity: SnackbarSeverity): void {
         switch (severity) {
             case 'info':
-                this.snackbarService.add(new InfoSnackbar(
+                this.snackbarService.add(new NgxInfoSnackbar(
                     'Message sent',
                     '',
-                    new SnackbarAction(
+                    new NgxSnackbarAction(
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
@@ -35,10 +35,10 @@ export class StorybookSnackbarContainerWrapperComponent {
                 ));
                 break;
             case 'success':
-                this.snackbarService.add(new SuccessSnackbar(
+                this.snackbarService.add(new NgxSuccessSnackbar(
                     'Message sent',
                     '',
-                    new SnackbarAction(
+                    new NgxSnackbarAction(
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
@@ -48,10 +48,10 @@ export class StorybookSnackbarContainerWrapperComponent {
                 ));
                 break;
             case 'warning':
-                this.snackbarService.add(new WarnSnackbar(
+                this.snackbarService.add(new NgxWarnSnackbar(
                     'Message sent',
                     'A snackbar added from Storybook. with some more text just to see what happens when I do that',
-                    new SnackbarAction(
+                    new NgxSnackbarAction(
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
@@ -60,10 +60,10 @@ export class StorybookSnackbarContainerWrapperComponent {
                 ));
                 break;
             case 'error':
-                this.snackbarService.add(new ErrorSnackbar(
+                this.snackbarService.add(new NgxErrorSnackbar(
                     'Message sent',
                     '',
-                    new SnackbarAction(
+                    new NgxSnackbarAction(
                         'Open ticket',
                         () => {
                             alert('Open ticket has been clicked');

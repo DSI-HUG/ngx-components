@@ -1,7 +1,7 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ErrorSnackbar, SnackbarService } from './snackbar.service';
 import { NgxSnackbarContainerComponent } from './snackbar-container.component';
+import { NgxErrorSnackbar, SnackbarService } from './snackbar.service';
 
 describe('NgxSnackbarContainerComponent', () => {
     let fixture: ComponentFixture<NgxSnackbarContainerComponent>;
@@ -40,8 +40,8 @@ describe('NgxSnackbarContainerComponent', () => {
     });
 
     it('preserves the bottom-aligned grid, scale and CSS transitions', async () => {
-        service.add(new ErrorSnackbar('Older'));
-        service.add(new ErrorSnackbar('Newer'));
+        service.add(new NgxErrorSnackbar('Older'));
+        service.add(new NgxErrorSnackbar('Newer'));
         await renderSizes();
 
         const snackbars = host.querySelectorAll<HTMLElement>('ngx-snackbar');
@@ -59,9 +59,9 @@ describe('NgxSnackbarContainerComponent', () => {
     });
 
     it('expands variable-height snackbars with the original gap and extra hover slot', async () => {
-        service.add(new ErrorSnackbar('Tall '.repeat(100)));
-        service.add(new ErrorSnackbar('Medium '.repeat(20)));
-        service.add(new ErrorSnackbar('Short'));
+        service.add(new NgxErrorSnackbar('Tall '.repeat(100)));
+        service.add(new NgxErrorSnackbar('Medium '.repeat(20)));
+        service.add(new NgxErrorSnackbar('Short'));
         await renderSizes();
         const snackbars = host.querySelectorAll<HTMLElement>('ngx-snackbar');
         snackbars[2].querySelectorAll<HTMLButtonElement>('button')[0].focus();
@@ -79,10 +79,10 @@ describe('NgxSnackbarContainerComponent', () => {
     });
 
     it('updates measured spacing after resizing and removing a snackbar', async () => {
-        service.add(new ErrorSnackbar('Wrapping text '.repeat(30)));
-        const middle = new ErrorSnackbar('Middle');
+        service.add(new NgxErrorSnackbar('Wrapping text '.repeat(30)));
+        const middle = new NgxErrorSnackbar('Middle');
         service.add(middle);
-        service.add(new ErrorSnackbar('Short'));
+        service.add(new NgxErrorSnackbar('Short'));
         await renderSizes();
         host.querySelectorAll<HTMLButtonElement>('button')[2].focus();
         await renderSizes();

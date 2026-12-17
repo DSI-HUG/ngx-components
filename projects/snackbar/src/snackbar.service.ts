@@ -2,7 +2,7 @@ import { Injectable, signal } from '@angular/core';
 
 export type SnackbarSeverity = 'info' | 'success' | 'warning' | 'error';
 
-export class SnackbarAction {
+export class NgxSnackbarAction {
     public readonly name: string;
     public readonly execute: () => void;
 
@@ -18,7 +18,7 @@ export class SnackbarAction {
 abstract class BaseSnackbar {
     public readonly title: string;
     public readonly body: string | undefined;
-    public readonly action: SnackbarAction | undefined;
+    public readonly action: NgxSnackbarAction | undefined;
     public readonly uuid: string;
 
     public readonly abstract severity: SnackbarSeverity;
@@ -26,7 +26,7 @@ abstract class BaseSnackbar {
     public constructor(
         title: string,
         body?: string,
-        action?: SnackbarAction,
+        action?: NgxSnackbarAction,
     ) {
         this.uuid = crypto.randomUUID();
         this.title = title;
@@ -39,14 +39,14 @@ abstract class BaseSnackbar {
     }
 }
 
-export class InfoSnackbar extends BaseSnackbar {
+export class NgxInfoSnackbar extends BaseSnackbar {
     public readonly severity = 'info';
     public readonly duration: number;
 
     public constructor(
         title: string,
         body?: string,
-        action?: SnackbarAction,
+        action?: NgxSnackbarAction,
         duration?: number,
     ) {
         super(title, body, action);
@@ -54,14 +54,14 @@ export class InfoSnackbar extends BaseSnackbar {
     }
 }
 
-export class SuccessSnackbar extends BaseSnackbar {
+export class NgxSuccessSnackbar extends BaseSnackbar {
     public readonly severity = 'success';
     public readonly duration: number;
 
     public constructor(
         title: string,
         body?: string,
-        action?: SnackbarAction,
+        action?: NgxSnackbarAction,
         duration?: number,
     ) {
         super(title, body, action);
@@ -69,15 +69,15 @@ export class SuccessSnackbar extends BaseSnackbar {
     }
 }
 
-export class WarnSnackbar extends BaseSnackbar {
+export class NgxWarnSnackbar extends BaseSnackbar {
     public readonly severity = 'warning';
 }
 
-export class ErrorSnackbar extends BaseSnackbar {
+export class NgxErrorSnackbar extends BaseSnackbar {
     public readonly severity = 'error';
 }
 
-export type Snackbar = InfoSnackbar | SuccessSnackbar | WarnSnackbar | ErrorSnackbar;
+export type Snackbar = NgxInfoSnackbar | NgxSuccessSnackbar | NgxWarnSnackbar | NgxErrorSnackbar;
 
 @Injectable({
     providedIn: 'root',
