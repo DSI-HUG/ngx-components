@@ -1,3 +1,22 @@
+## 22.0.0-alpha.7 (2026-12-17)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f6113792](https://github.com/DSI-HUG/ngx-components/commit/f6113792))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e9](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e9))
+- **NGXCPTS-49:** pr review optimization ([ff73d68a](https://github.com/DSI-HUG/ngx-components/commit/ff73d68a))
+- **NGXCPTS-60:** new date format standard for de-CH ([87aaee04](https://github.com/DSI-HUG/ngx-components/commit/87aaee04))
+
+### 🐛 Fixes
+
+- **FC-145:** partial date test fix ([d2d3a63d](https://github.com/DSI-HUG/ngx-components/commit/d2d3a63d))
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+- Guillaume Marcel
+- Nathanael Martin @nathanaelmartin
+
 ## 22.0.0-alpha.6 (2026-11-27)
 
 This was a version bump only for @hug/ngx-core to align it with other projects, there were no code changes.

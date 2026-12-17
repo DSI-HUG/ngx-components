@@ -1,3 +1,18 @@
+## 22.0.0-alpha.6 (2026-12-17)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f6113792](https://github.com/DSI-HUG/ngx-components/commit/f6113792))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e9](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e9))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.7`
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+
 ## 22.0.0-alpha.5 (2026-11-27)
 
 This was a version bump only for @hug/ngx-message-box to align it with other projects, there were no code changes.
