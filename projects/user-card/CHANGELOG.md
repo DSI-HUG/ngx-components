@@ -1,3 +1,21 @@
+## 22.0.0-alpha.7 (2026-12-17)
+
+### 🚀 Features
+
+- upgrade to @hug/eslint-config 29 + eslint 10 (#NGXCPTS-62) ([f6113792](https://github.com/DSI-HUG/ngx-components/commit/f6113792))
+- upgrade dependencies + remove unsued @angular/animations (#NGXCPTS-62) ([c4ede5e9](https://github.com/DSI-HUG/ngx-components/commit/c4ede5e9))
+- **i18n:** use shortTitle to chose service to use + clean (#NGXCPTS-56) ([f5cf892e](https://github.com/DSI-HUG/ngx-components/commit/f5cf892e))
+- **i18n:** adding adapter to use old and new data for usercard display and intl (#NGXCPTS-56) ([e7b74c82](https://github.com/DSI-HUG/ngx-components/commit/e7b74c82))
+
+### 🌱 Dependencies
+
+- **@hug/ngx-core**: upgraded to `v22.0.0-alpha.7`
+
+### ❤️ Thank You
+
+- damien-guillermet @damien-guillermet
+- Mathieu VALENTIN
+
 ## 22.0.0-alpha.6 (2026-11-27)
 
 ### 🌱 Dependencies
