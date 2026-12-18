@@ -50,7 +50,7 @@ export class NgxInfoSnackbar extends BaseSnackbar {
         duration?: number,
     ) {
         super(title, body, action);
-        this.duration = duration || 3000;
+        this.duration = duration || 4000;
     }
 }
 
@@ -65,7 +65,7 @@ export class NgxSuccessSnackbar extends BaseSnackbar {
         duration?: number,
     ) {
         super(title, body, action);
-        this.duration = duration || 3000;
+        this.duration = duration || 4000;
     }
 }
 

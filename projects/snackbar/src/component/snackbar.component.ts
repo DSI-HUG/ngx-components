@@ -2,9 +2,9 @@ import { Component, computed, DestroyRef, effect, ElementRef, inject, input, out
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
+import { resizeSignal } from '@hug/ngx-core';
 import { timer } from 'rxjs';
 
-import { resizeSignal } from '@hug/ngx-core';
 import type { Snackbar } from '../snackbar.service';
 
 @Component({

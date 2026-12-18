@@ -283,7 +283,7 @@ export const statusDuration: Story = {
             title: 'Sample Status Title',
             type: 'info',
             text: 'Message with custom duration.',
-            duration: 3000, // Duration in milliseconds
+            duration: 4000, // Duration in milliseconds
         },
     },
 };
