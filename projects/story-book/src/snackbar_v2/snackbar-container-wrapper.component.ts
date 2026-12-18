@@ -1,20 +1,19 @@
 import { Component, inject } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
-
 import { NgxErrorSnackbar, NgxInfoSnackbar, NgxSnackbarAction, NgxSnackbarContainerComponent, NgxSuccessSnackbar, NgxWarnSnackbar, SnackbarService, type SnackbarSeverity } from '@hug/ngx-snackbar';
 
 @Component({
     selector: 'storybook-snackbar-container-wrapper',
     imports: [
         NgxSnackbarContainerComponent,
-        MatButtonModule
+        MatButtonModule,
     ],
     providers: [
-        SnackbarService
+        SnackbarService,
     ],
-     
+
     templateUrl: './snackbar-container-wrapper.component.html',
-    styleUrl: './snackbar-container-wrapper.component.scss'
+    styleUrl: './snackbar-container-wrapper.component.scss',
 })
 export class StorybookSnackbarContainerWrapperComponent {
     private readonly snackbarService = inject(SnackbarService);
@@ -29,9 +28,9 @@ export class StorybookSnackbarContainerWrapperComponent {
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
-                        }
+                        },
                     ),
-                    3000
+                    4000,
                 ));
                 break;
             case 'success':
@@ -42,9 +41,9 @@ export class StorybookSnackbarContainerWrapperComponent {
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
-                        }
+                        },
                     ),
-                    3000
+                    4000,
                 ));
                 break;
             case 'warning':
@@ -55,8 +54,8 @@ export class StorybookSnackbarContainerWrapperComponent {
                         'Revert',
                         () => {
                             alert('Revert has been clicked');
-                        }
-                    )
+                        },
+                    ),
                 ));
                 break;
             case 'error':
@@ -67,8 +66,8 @@ export class StorybookSnackbarContainerWrapperComponent {
                         'Open ticket',
                         () => {
                             alert('Open ticket has been clicked');
-                        }
-                    )
+                        },
+                    ),
                 ));
                 break;
             default:
