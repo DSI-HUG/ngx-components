@@ -259,7 +259,10 @@
                 "test": {
                     "builder": "@angular/build:unit-test",
                     "options": {
-                        "tsConfig": "projects/snackbar/tsconfig.spec.json"
+                        "tsConfig": "projects/snackbar/tsconfig.spec.json",
+                        "browsers": [
+                            "ChromiumHeadless"
+                        ]
                     }
                 }
             }
