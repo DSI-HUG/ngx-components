@@ -26,7 +26,9 @@
     "sideEffects": false,
     "scripts": {
         "lint": "eslint . --fix",
+        "pretest": "playwright install chromium --only-shell",
         "test": "ng test snackbar",
+        "pretest:ci": "playwright install chromium --only-shell",
         "test:ci": "ng test snackbar --watch=false",
         "build:ng": "ng build snackbar -c=production",
         "build": "nx build:ng @hug/ngx-snackbar --verbose",

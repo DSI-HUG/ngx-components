@@ -1,7 +1,7 @@
 import { type ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { NgxSnackbarContainerComponent } from './snackbar-container.component';
 import { NgxErrorSnackbar, SnackbarService } from './snackbar.service';
+import { NgxSnackbarContainerComponent } from './snackbar-container.component';
 
 describe('NgxSnackbarContainerComponent', () => {
     let fixture: ComponentFixture<NgxSnackbarContainerComponent>;
